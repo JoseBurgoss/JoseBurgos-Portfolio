@@ -30,15 +30,15 @@ export interface Ui {
 export const ui: Record<Lang, Ui> = {
   es: {
     meta: {
-      homeTitle: 'José Burgos — Desarrollador Full-Stack & Mobile',
-      homeDescription: 'Ingeniero en Computación en Maracaibo. Apps móviles y web con React Native, TypeScript y Go. Abierto a oportunidades remotas y proyectos freelance.',
+      homeTitle: 'José Burgos — Líder de Proyectos de Tecnología · Full-Stack & Mobile',
+      homeDescription: 'Ingeniero en Computación y Líder de Proyectos de Tecnología en Maracaibo. Arquitectura y desarrollo de plataformas web, móviles y backend con Go, .NET, TypeScript y React Native.',
     },
     nav: { label: 'Principal', skip: 'Saltar al contenido', work: 'Trabajo', method: 'Método', about: 'Sobre mí', stack: 'Stack', contact: 'Contacto', menu: 'Menú', close: 'Cerrar', switchTo: 'Cambiar a inglés', home: 'José Burgos, inicio', toDay: 'Cambiar a modo día', toNight: 'Cambiar a modo noche' },
     hero: {
-      role: 'Desarrollador Full-Stack & Mobile',
+      role: 'Líder de Proyectos de Tecnología · Full-Stack & Mobile',
       where: 'Maracaibo',
       titleLines: ['Apps que', 'aguantan'],
-      sub: 'Ingeniero en Computación. Diseño, construyo y sostengo en producción apps móviles y web con React Native, TypeScript y Go.',
+      sub: 'Ingeniero en Computación. Lidero equipos de ingeniería y diseño, construyo y sostengo en producción plataformas web, móviles y backend con Go, .NET, TypeScript y React Native.',
       ctaWork: 'Ver trabajo',
       ctaCv: 'Descargar CV',
       nowTitle: 'Ahora mismo',
@@ -54,9 +54,9 @@ export const ui: Record<Lang, Ui> = {
     ficha: {
       items: [
         { k: 'Formación', v: 'Ing. en Computación' },
-        { k: 'Hoy en', v: 'ALKOSTO · Innovación' },
+        { k: 'Hoy en', v: 'ALKOSTO · Líder de Proyectos' },
         { k: 'Demos en producción', v: '{n} prototipos' },
-        { k: 'Disponible para', v: 'Remoto y freelance' },
+        { k: 'Enfoque', v: 'Arquitectura y liderazgo' },
       ],
     },
     method: { kicker: 'Método', title: 'Seis hábitos, con pruebas detrás.', lead: 'No es una lista de valores: cada hábito tiene algo concreto que puedes revisar.', habitsLabel: 'Hábitos de trabajo' },
@@ -80,7 +80,7 @@ export const ui: Record<Lang, Ui> = {
     about: { kicker: 'Sobre mí', title: 'Código que se queda en pie.', photoAlt: 'Retrato de José Burgos', facts: 'Datos rápidos' },
     experience: { kicker: 'Experiencia', title: 'Dónde he trabajado.', education: 'Educación', certsTitle: 'Certificaciones' },
     stack: { kicker: 'Stack', title: 'Con qué trabajo.' },
-    contact: { title: 'Hablemos', lead: 'Estoy abierto a oportunidades remotas y a proyectos freelance de web y móvil.', linkedin: 'LinkedIn', github: 'GitHub', cvEs: 'CV en español', cvEn: 'CV en inglés', copy: 'Copiar correo', copied: 'Copiado' },
+    contact: { title: 'Hablemos', lead: 'Si quieres conversar sobre arquitectura de software, ingeniería o proyectos de producto, escríbeme.', linkedin: 'LinkedIn', github: 'GitHub', cvEs: 'CV en español', cvEn: 'CV en inglés', copy: 'Copiar correo', copied: 'Copiado' },
     project: {
       back: 'Trabajo', kind: 'Tipo', status: 'Estado', stack: 'Stack', link: 'Enlace', gallery: 'Capturas', next: 'Siguiente caso', academic: 'Proyecto universitario', toc: 'En esta página',
       mov: movements.es,
@@ -109,15 +109,15 @@ export const ui: Record<Lang, Ui> = {
   },
   en: {
     meta: {
-      homeTitle: 'José Burgos — Full-Stack & Mobile Developer',
-      homeDescription: 'Computer Engineer based in Maracaibo. Mobile and web apps with React Native, TypeScript and Go. Open to remote roles and freelance projects.',
+      homeTitle: 'José Burgos — Technology Project Lead · Full-Stack & Mobile',
+      homeDescription: 'Computer Engineer and Technology Project Lead based in Maracaibo. Software architecture and web, mobile and backend platforms with Go, .NET, TypeScript and React Native.',
     },
     nav: { label: 'Main', skip: 'Skip to content', work: 'Work', method: 'Method', about: 'About', stack: 'Stack', contact: 'Contact', menu: 'Menu', close: 'Close', switchTo: 'Switch to Spanish', home: 'José Burgos, home', toDay: 'Switch to day mode', toNight: 'Switch to night mode' },
     hero: {
-      role: 'Full-Stack & Mobile Developer',
+      role: 'Technology Project Lead · Full-Stack & Mobile',
       where: 'Maracaibo',
       titleLines: ['Apps that', 'hold up'],
-      sub: 'Computer Engineer. I design, build and keep mobile and web apps running in production, with React Native, TypeScript and Go.',
+      sub: 'Computer Engineer. I lead engineering teams and design, build and keep web, mobile and backend platforms running in production with Go, .NET, TypeScript and React Native.',
       ctaWork: 'See work',
       ctaCv: 'Download CV',
       nowTitle: 'Right now',
@@ -133,9 +133,9 @@ export const ui: Record<Lang, Ui> = {
     ficha: {
       items: [
         { k: 'Education', v: 'Computer Engineering' },
-        { k: 'Today at', v: 'ALKOSTO · Innovation' },
+        { k: 'Today at', v: 'ALKOSTO · Tech Project Lead' },
         { k: 'Demos in production', v: '{n} prototypes' },
-        { k: 'Available for', v: 'Remote and freelance' },
+        { k: 'Focus', v: 'Architecture & leadership' },
       ],
     },
     method: { kicker: 'Method', title: 'Six habits, with tests behind them.', lead: 'Not a list of values: every habit has something concrete you can check.', habitsLabel: 'Working habits' },
@@ -159,7 +159,7 @@ export const ui: Record<Lang, Ui> = {
     about: { kicker: 'About', title: 'Code that stays standing.', photoAlt: 'Portrait of José Burgos', facts: 'Quick facts' },
     experience: { kicker: 'Experience', title: 'Where I have worked.', education: 'Education', certsTitle: 'Certifications' },
     stack: { kicker: 'Stack', title: 'What I work with.' },
-    contact: { title: 'Let’s talk', lead: 'I’m open to remote roles and freelance web and mobile projects.', linkedin: 'LinkedIn', github: 'GitHub', cvEs: 'CV in Spanish', cvEn: 'CV in English', copy: 'Copy email', copied: 'Copied' },
+    contact: { title: 'Let’s talk', lead: 'If you want to talk software architecture, engineering or product builds, feel free to reach out.', linkedin: 'LinkedIn', github: 'GitHub', cvEs: 'CV in Spanish', cvEn: 'CV in English', copy: 'Copy email', copied: 'Copied' },
     project: {
       back: 'Work', kind: 'Type', status: 'Status', stack: 'Stack', link: 'Link', gallery: 'Screenshots', next: 'Next case', academic: 'University project', toc: 'On this page',
       mov: movements.en,

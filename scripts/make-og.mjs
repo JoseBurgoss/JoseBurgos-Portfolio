@@ -31,8 +31,8 @@ await render({
   mark: { x: 1008, y: 108, s: 120 },
   lines: [
     { text: 'José Burgos', y: 250, size: 96, weight: 800, color: TEXT },
-    { text: 'Full-Stack &amp; Mobile Developer', y: 322, size: 36, weight: 600, color: TEXT },
-    { text: 'Apps that hold up · React Native · TypeScript · Go', y: 384, size: 26, color: MUTED },
+    { text: 'Technology Project Lead · Full-Stack &amp; Mobile', y: 322, size: 34, weight: 600, color: TEXT },
+    { text: 'Apps that hold up · Go · .NET · TypeScript · React Native', y: 384, size: 25, color: MUTED },
     { text: 'jose.burgo.dev', y: 560, size: 24, color: MUTED },
   ],
 });
@@ -47,8 +47,8 @@ if (process.argv.includes('--banner')) {
     mark: { x: 1400, y: 60, s: 72 },
     lines: [
       { text: 'Apps that hold up', y: 170, size: 52, weight: 800, color: TEXT },
-      { text: 'Full-Stack &amp; Mobile Developer', y: 220, size: 26, weight: 600, color: TEXT },
-      { text: 'React Native · TypeScript · Go', y: 258, size: 22, color: MUTED },
+      { text: 'Technology Project Lead · Full-Stack &amp; Mobile', y: 220, size: 24, weight: 600, color: TEXT },
+      { text: 'Go · .NET · TypeScript · React Native', y: 258, size: 22, color: MUTED },
       { text: 'jose.burgo.dev', y: 298, size: 20, color: MUTED },
     ],
   });

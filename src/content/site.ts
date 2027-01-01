@@ -28,12 +28,12 @@ export const site = {
 
   about: {
     es: [
-      'Soy Ingeniero en Computación (Universidad Rafael Urdaneta) y desarrollador Full-Stack & Mobile en Maracaibo. En la división de Innovación de ALKOSTO construyo aplicaciones de consumo y de operación con React Native, Expo, React/Next.js, TypeScript, Node.js y Go, incluyendo sistemas en tiempo real, geolocalización y notificaciones push.',
-      'Me interesa entregar software confiable y mantenible: APIs REST, JWT/RBAC, PostgreSQL y MySQL, Docker, CI/CD y Sentry. También estudio ciberseguridad.',
+      'Soy Ingeniero en Computación (Universidad Rafael Urdaneta) y Líder de Proyectos de Tecnología en Maracaibo. En el área de Tecnología e Innovación de ALKOSTO lidero un equipo multidisciplinario de ingeniería y QA a cargo de sistemas internos críticos y plataformas comerciales y operativas multi-sucursal.',
+      'Combino experiencia práctica full-stack y móvil (Go, .NET, TypeScript, React/Next.js, React Native/Expo, PostgreSQL y MySQL, Docker y CI/CD) con arquitectura de software, auditoría técnica, seguridad aplicativa y continuidad operativa. Certificado en ciberseguridad por Google y Cisco.',
     ],
     en: [
-      "I'm a Computer Engineer (Rafael Urdaneta University) and a Full-Stack & Mobile developer based in Maracaibo. In ALKOSTO's Innovation division I build consumer and operational apps with React Native, Expo, React/Next.js, TypeScript, Node.js and Go, including real-time systems, geolocation and push notifications.",
-      'I care about shipping reliable, maintainable software: REST APIs, JWT/RBAC, PostgreSQL and MySQL, Docker, CI/CD and Sentry. I also study cybersecurity.',
+      "I'm a Computer Engineer (Rafael Urdaneta University) and Technology Project Lead based in Maracaibo. In ALKOSTO's Technology & Innovation division I lead a multidisciplinary engineering and QA team focused on core internal systems and commercial and operational retail platforms.",
+      'I combine hands-on full-stack and mobile engineering (Go, .NET, TypeScript, React/Next.js, React Native/Expo, PostgreSQL and MySQL, Docker and CI/CD) with software architecture, technical delivery audits, application security and operational continuity. Google and Cisco cybersecurity certified.',
     ],
   } as L10n<string[]>,
 
@@ -44,10 +44,35 @@ export const site = {
 
   experience: [
     {
+      id: 'alkosto-lead',
+      role: { es: 'Líder de Proyectos de Tecnología', en: 'Technology Project Lead' },
+      org: 'ALKOSTO',
+      period: { es: 'Dic 2026 — Presente', en: 'Dec 2026 — Present' },
+      place: { es: 'Maracaibo, Venezuela · Presencial', en: 'Maracaibo, Venezuela · On-site' },
+      summary: {
+        es: 'Tecnología e Innovación. Liderazgo técnico, arquitectura y dirección de entregas para una operación retail multi-sucursal.',
+        en: 'Technology & Innovation. Technical leadership, software architecture and delivery oversight across a multi-branch retail operation.',
+      },
+      highlights: {
+        es: [
+          'Liderazgo técnico y coordinación diaria de un equipo multidisciplinario de ingeniería y QA (6+ desarrolladores y analistas).',
+          'Planificación, arquitectura y seguimiento técnico de plataformas empresariales internas críticas (servicios backend en Go, aplicaciones de escritorio .NET y modelo de datos centralizado), junto con estándares transversales de diseño, calidad y seguridad.',
+          'Dirección de entregas y evolución del ecosistema de plataformas internas y comerciales: e-commerce (web y apps nativas Android/iOS), conciliación de pagos digitales, portales de proveedores, flujos interdepartamentales y soporte operativo.',
+          'Alineación directa entre Gerencia de Tecnología, Dirección y áreas operativas (Finanzas, Compras, Contabilidad, Operaciones y Talento Humano), priorizando roadmap, auditoría técnica de entregas, seguridad aplicativa y continuidad operativa.',
+        ],
+        en: [
+          'Technical leadership and daily coordination of a multidisciplinary engineering and QA team (6+ developers and analysts).',
+          'Architecture, planning and technical oversight of core internal enterprise platforms (Go backend services, .NET desktop applications and centralized data modeling), alongside cross-cutting design, quality and security standards.',
+          'Delivery management and evolution of internal and commercial retail platforms: e-commerce (web and native Android/iOS apps), digital payment reconciliation, supplier portals, interdepartmental workflows and operational support tools.',
+          'Direct alignment between Technology Management, Executive Leadership and operational areas (Finance, Purchasing, Accounting, Operations and HR), prioritizing roadmap, technical delivery audits, application security and operational continuity.',
+        ],
+      },
+    },
+    {
       id: 'alkosto',
       role: { es: 'Innovation Software Engineer', en: 'Innovation Software Engineer' },
       org: 'ALKOSTO',
-      period: { es: 'Oct 2025 — Presente', en: 'Oct 2025 — Present' },
+      period: { es: 'Oct 2025 — Nov 2026', en: 'Oct 2025 — Nov 2026' },
       place: { es: 'Maracaibo, Venezuela · Presencial', en: 'Maracaibo, Venezuela · On-site' },
       summary: {
         es: 'División de Innovación. Plataformas de consumo y operativas con React Native/Expo, React/Next.js, TypeScript, Node.js y Go.',
@@ -104,7 +129,7 @@ export const site = {
   stack: [
     { id: 'mobile', label: { es: 'Móvil', en: 'Mobile' }, items: ['React Native', 'Expo', 'Google Maps SDK', 'Push notifications', 'Android (Java)'] },
     { id: 'web', label: { es: 'Web', en: 'Web' }, items: ['React', 'Next.js', 'TypeScript', 'Astro', 'HTML & CSS', 'shadcn/ui'] },
-    { id: 'backend', label: { es: 'Backend y datos', en: 'Backend & data' }, items: ['Node.js', 'Express', 'Go (Gin/GORM)', 'REST', 'WebSockets / SSE', 'JWT / RBAC', 'PostgreSQL', 'MySQL / MariaDB', 'Firebase'] },
+    { id: 'backend', label: { es: 'Backend y datos', en: 'Backend & data' }, items: ['Node.js', 'Express', 'Go (Gin/GORM)', '.NET', 'REST', 'WebSockets / SSE', 'JWT / RBAC', 'PostgreSQL', 'MySQL / MariaDB', 'Firebase'] },
     { id: 'tools', label: { es: 'Herramientas', en: 'Tooling' }, items: ['Docker', 'Git (Git Flow)', 'Jest', 'Sentry', 'Vite', 'CI/CD'] },
   ] as StackGroup[],
 
